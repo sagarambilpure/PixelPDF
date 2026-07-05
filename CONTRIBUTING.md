@@ -47,6 +47,3 @@ how you ran the app (source or a prebuilt release), and steps to reproduce.
 Each OS builds on its own machine via `build_windows.bat` / `build_macos.sh` /
 `build_linux.sh` (all use `PixelPDF.spec`). Tagging `vX.Y.Z` triggers the CI to
 build and publish all three automatically.
-
-By contributing you agree your contributions are licensed under the project's
-[MIT License](LICENSE).

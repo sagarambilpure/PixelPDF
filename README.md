@@ -8,7 +8,6 @@
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-blue">
   <img alt="Qt" src="https://img.shields.io/badge/UI-PySide6%20(Qt)-41cd52">
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
 Built with **PySide6** (Qt), **PyMuPDF** and **pikepdf**.
@@ -165,7 +164,3 @@ The recovery tool is for unlocking PDFs **you own** or are authorised to access
 when the password has been forgotten. Recovery time grows very quickly with
 password length and character-set size; long, complex passwords may be
 infeasible to recover.
-
-## 📄 License
-
-[MIT](LICENSE) — do whatever you like; no warranty.
