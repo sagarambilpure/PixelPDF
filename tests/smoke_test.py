@@ -114,7 +114,7 @@ def test_images_and_crop(tmp: str) -> None:
     session = Session()
     new_pdf = session.images_to_pdf([png, png])
     assert new_pdf.page_count == 2, "images_to_pdf should create one page per image"
-    print("[ok] images/signature/text/shapes/crop/images\u2192pdf")
+    print("[ok] images/signature/text/shapes/crop/images->pdf")
 
 
 def test_undo_redo_revert(tmp: str) -> None:
