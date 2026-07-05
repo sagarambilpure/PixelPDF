@@ -1,0 +1,47 @@
+name: Bug report
+description: Report something that isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected instead.
+      placeholder: When I click X, Y happens instead of Z.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a PDF
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: how-run
+    attributes:
+      label: How did you run PixelPDF?
+      options:
+        - Prebuilt release (standalone app)
+        - From source (python run.py)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Any error text / logs
+      description: If you ran from source, paste any traceback from the terminal.
+      render: shell

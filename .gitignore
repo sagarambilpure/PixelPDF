@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+.build-venv/
+env/
+venv/
+ENV/
+
+# PyInstaller build output
+build/
+dist/
+release/
+*.manifest
+
+# Keep the build recipe (it's source, not output)
+!PixelPDF.spec
+
+# Packaging / distribution
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Test / runtime output
+tests/output/
+tests/*.pdf
+tests/*.png
+*.log
